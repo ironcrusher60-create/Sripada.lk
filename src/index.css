@@ -1,0 +1,72 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+@layer base {
+  :root {
+    --sp-forest: #0e2920;
+    --sp-forest-soft: #14362a;
+    --sp-midnight: #070b09;
+    --sp-obsidian: #0c1210;
+    --sp-gold: #d4a853;
+    --sp-gold-muted: #b68c3e;
+    --sp-ivory: #f6f4ef;
+    --sp-mist: #9ca8a2;
+  }
+
+  html {
+    background-color: #070b09;
+    color: #f6f4ef;
+    font-family: 'Noto Sans Sinhala', system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+  }
+}
+
+.font-display {
+  font-family: 'Playfair Display', 'Noto Sans Sinhala', Georgia, serif;
+}
+
+.font-sinhala {
+  font-family: 'Noto Sans Sinhala', system-ui, -apple-system, sans-serif;
+}
+
+/* Custom scrollbar for refined documentary feel */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #070b09;
+}
+::-webkit-scrollbar-thumb {
+  background: #1f3d31;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #d4a853;
+}
+
+/* Leaflet map dark-emerald atmospheric integration */
+.sripada-leaflet-container .leaflet-tile-pane {
+  filter: saturate(0.85) contrast(1.04) brightness(0.92);
+}
+
+.sripada-leaflet-container .leaflet-popup-content-wrapper {
+  background-color: #0c1210;
+  color: #f6f4ef;
+  border: 1px solid rgba(212, 168, 83, 0.35);
+  border-radius: 10px;
+}
+
+.sripada-leaflet-container .leaflet-popup-tip {
+  background-color: #0c1210;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
